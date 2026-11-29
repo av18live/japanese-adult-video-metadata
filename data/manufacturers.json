@@ -1,6 +1,6 @@
 {
   "source": "https://ja7play.com",
-  "updated": "2026-11-28T00:00:14.462Z",
+  "updated": "2026-11-29T00:00:14.758Z",
   "count": 100,
   "data": [
     {
@@ -15,12 +15,12 @@
     },
     {
       "name": "MOODYZ",
-      "video_count": 1081,
+      "video_count": 1083,
       "url": "https://ja7play.com/tw/category/manufacturer/MOODYZ"
     },
     {
       "name": "無資料",
-      "video_count": 740,
+      "video_count": 745,
       "url": "https://ja7play.com/tw/category/manufacturer/%E7%84%A1%E8%B3%87%E6%96%99"
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "name": "セレブの友",
-      "video_count": 241,
+      "video_count": 242,
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%BB%E3%83%AC%E3%83%96%E3%81%AE%E5%8F%8B"
     },
     {
@@ -110,7 +110,7 @@
     },
     {
       "name": "WANZ",
-      "video_count": 176,
+      "video_count": 177,
       "url": "https://ja7play.com/tw/category/manufacturer/WANZ"
     },
     {
@@ -249,14 +249,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/intec%20inc"
     },
     {
+      "name": "グローバルメディアエンタテインメント",
+      "video_count": 70,
+      "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88"
+    },
+    {
       "name": "h.m.p",
       "video_count": 68,
       "url": "https://ja7play.com/tw/category/manufacturer/h.m.p"
-    },
-    {
-      "name": "グローバルメディアエンタテインメント",
-      "video_count": 68,
-      "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88"
     },
     {
       "name": "グローバルメディアアネックス",
@@ -469,14 +469,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/K.M.P."
     },
     {
+      "name": "faleno",
+      "video_count": 30,
+      "url": "https://ja7play.com/tw/category/manufacturer/faleno"
+    },
+    {
       "name": "prestige",
       "video_count": 30,
       "url": "https://ja7play.com/tw/category/manufacturer/prestige"
-    },
-    {
-      "name": "faleno",
-      "video_count": 29,
-      "url": "https://ja7play.com/tw/category/manufacturer/faleno"
     },
     {
       "name": "あたご屋/エマニエル",
