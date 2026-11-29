@@ -1,6 +1,6 @@
 {
   "source": "https://ja7play.com",
-  "updated": "2026-11-28T00:00:13.234Z",
+  "updated": "2026-11-29T00:00:13.259Z",
   "count": 2293,
   "data": [
     {
@@ -85,7 +85,7 @@
     },
     {
       "name": "新井里真",
-      "video_count": 64,
+      "video_count": 65,
       "url": "https://ja7play.com/tw/category/actor/%E6%96%B0%E4%BA%95%E9%87%8C%E7%9C%9F"
     },
     {
@@ -140,7 +140,7 @@
     },
     {
       "name": "静河",
-      "video_count": 55,
+      "video_count": 56,
       "url": "https://ja7play.com/tw/category/actor/%E9%9D%99%E6%B2%B3"
     },
     {
@@ -414,6 +414,11 @@
       "url": "https://ja7play.com/tw/category/actor/%E9%BB%92%E5%92%B2%E8%8F%AF"
     },
     {
+      "name": "翔田千里",
+      "video_count": 31,
+      "url": "https://ja7play.com/tw/category/actor/%E7%BF%94%E7%94%B0%E5%8D%83%E9%87%8C"
+    },
+    {
       "name": "二葉惠麻",
       "video_count": 30,
       "url": "https://ja7play.com/tw/category/actor/%E4%BA%8C%E8%91%89%E6%83%A0%E9%BA%BB"
@@ -444,11 +449,6 @@
       "url": "https://ja7play.com/tw/category/actor/%E7%94%B1%E8%89%AF%E4%BD%B3%E5%A5%88"
     },
     {
-      "name": "翔田千里",
-      "video_count": 30,
-      "url": "https://ja7play.com/tw/category/actor/%E7%BF%94%E7%94%B0%E5%8D%83%E9%87%8C"
-    },
-    {
       "name": "辻井穗乃果",
       "video_count": 30,
       "url": "https://ja7play.com/tw/category/actor/%E8%BE%BB%E4%BA%95%E7%A9%97%E4%B9%83%E6%9E%9C"
@@ -474,6 +474,11 @@
       "url": "https://ja7play.com/tw/category/actor/%E4%BD%90%E8%97%A4%E6%84%9B%E7%91%A0"
     },
     {
+      "name": "千葉優花",
+      "video_count": 29,
+      "url": "https://ja7play.com/tw/category/actor/%E5%8D%83%E8%91%89%E5%84%AA%E8%8A%B1"
+    },
+    {
       "name": "小早川怜子",
       "video_count": 29,
       "url": "https://ja7play.com/tw/category/actor/%E5%B0%8F%E6%97%A9%E5%B7%9D%E6%80%9C%E5%AD%90"
@@ -497,11 +502,6 @@
       "name": "冬愛琴音",
       "video_count": 28,
       "url": "https://ja7play.com/tw/category/actor/%E5%86%AC%E6%84%9B%E7%90%B4%E9%9F%B3"
-    },
-    {
-      "name": "千葉優花",
-      "video_count": 28,
-      "url": "https://ja7play.com/tw/category/actor/%E5%8D%83%E8%91%89%E5%84%AA%E8%8A%B1"
     },
     {
       "name": "彌生美月",
@@ -699,6 +699,11 @@
       "url": "https://ja7play.com/tw/category/actor/%E6%AB%BB%E7%A9%BA%E6%A1%83"
     },
     {
+      "name": "涼森玲夢",
+      "video_count": 25,
+      "url": "https://ja7play.com/tw/category/actor/%E6%B6%BC%E6%A3%AE%E7%8E%B2%E5%A4%A2"
+    },
+    {
       "name": "清宮仁愛",
       "video_count": 25,
       "url": "https://ja7play.com/tw/category/actor/%E6%B8%85%E5%AE%AE%E4%BB%81%E6%84%9B"
@@ -774,9 +779,9 @@
       "url": "https://ja7play.com/tw/category/actor/%E6%B2%99%E6%9C%88%E8%8A%BD%E8%A1%A3"
     },
     {
-      "name": "涼森玲夢",
+      "name": "百田光希",
       "video_count": 24,
-      "url": "https://ja7play.com/tw/category/actor/%E6%B6%BC%E6%A3%AE%E7%8E%B2%E5%A4%A2"
+      "url": "https://ja7play.com/tw/category/actor/%E7%99%BE%E7%94%B0%E5%85%89%E5%B8%8C"
     },
     {
       "name": "皆瀨明里",
@@ -792,6 +797,11 @@
       "name": "篠原いよ",
       "video_count": 24,
       "url": "https://ja7play.com/tw/category/actor/%E7%AF%A0%E5%8E%9F%E3%81%84%E3%82%88"
+    },
+    {
+      "name": "葵伊吹",
+      "video_count": 24,
+      "url": "https://ja7play.com/tw/category/actor/%E8%91%B5%E4%BC%8A%E5%90%B9"
     },
     {
       "name": "香水純",
@@ -897,16 +907,6 @@
       "name": "白岩冬萌",
       "video_count": 23,
       "url": "https://ja7play.com/tw/category/actor/%E7%99%BD%E5%B2%A9%E5%86%AC%E8%90%8C"
-    },
-    {
-      "name": "百田光希",
-      "video_count": 23,
-      "url": "https://ja7play.com/tw/category/actor/%E7%99%BE%E7%94%B0%E5%85%89%E5%B8%8C"
-    },
-    {
-      "name": "葵伊吹",
-      "video_count": 23,
-      "url": "https://ja7play.com/tw/category/actor/%E8%91%B5%E4%BC%8A%E5%90%B9"
     },
     {
       "name": "蓮實克蕾雅",
@@ -1264,6 +1264,11 @@
       "url": "https://ja7play.com/tw/category/actor/%E5%B1%B1%E7%80%AC%E7%BE%8E%E7%B4%80"
     },
     {
+      "name": "明里紬",
+      "video_count": 20,
+      "url": "https://ja7play.com/tw/category/actor/%E6%98%8E%E9%87%8C%E7%B4%AC"
+    },
+    {
       "name": "星宮一花",
       "video_count": 20,
       "url": "https://ja7play.com/tw/category/actor/%E6%98%9F%E5%AE%AE%E4%B8%80%E8%8A%B1"
@@ -1387,11 +1392,6 @@
       "name": "日向夏",
       "video_count": 19,
       "url": "https://ja7play.com/tw/category/actor/%E6%97%A5%E5%90%91%E5%A4%8F"
-    },
-    {
-      "name": "明里紬",
-      "video_count": 19,
-      "url": "https://ja7play.com/tw/category/actor/%E6%98%8E%E9%87%8C%E7%B4%AC"
     },
     {
       "name": "春乃るる",
@@ -2019,6 +2019,11 @@
       "url": "https://ja7play.com/tw/category/actor/%E9%80%A2%E6%9C%88%E6%97%A5%E8%91%B5"
     },
     {
+      "name": "三佳詩",
+      "video_count": 12,
+      "url": "https://ja7play.com/tw/category/actor/%E4%B8%89%E4%BD%B3%E8%A9%A9"
+    },
+    {
       "name": "井上綾子",
       "video_count": 12,
       "url": "https://ja7play.com/tw/category/actor/%E4%BA%95%E4%B8%8A%E7%B6%BE%E5%AD%90"
@@ -2167,11 +2172,6 @@
       "name": "七瀬温",
       "video_count": 11,
       "url": "https://ja7play.com/tw/category/actor/%E4%B8%83%E7%80%AC%E6%B8%A9"
-    },
-    {
-      "name": "三佳詩",
-      "video_count": 11,
-      "url": "https://ja7play.com/tw/category/actor/%E4%B8%89%E4%BD%B3%E8%A9%A9"
     },
     {
       "name": "乃坂ひより",
@@ -2529,6 +2529,11 @@
       "url": "https://ja7play.com/tw/category/actor/%E4%B9%85%E9%81%A0%E7%BE%8E%E7%B7%92"
     },
     {
+      "name": "伊東沙蘭",
+      "video_count": 9,
+      "url": "https://ja7play.com/tw/category/actor/%E4%BC%8A%E6%9D%B1%E6%B2%99%E8%98%AD"
+    },
+    {
       "name": "光",
       "video_count": 9,
       "url": "https://ja7play.com/tw/category/actor/%E5%85%89"
@@ -2704,6 +2709,11 @@
       "url": "https://ja7play.com/tw/category/actor/%E3%81%A1%E3%81%AA%E3%81%BF%E3%82%93"
     },
     {
+      "name": "一場麗香",
+      "video_count": 8,
+      "url": "https://ja7play.com/tw/category/actor/%E4%B8%80%E5%A0%B4%E9%BA%97%E9%A6%99"
+    },
+    {
       "name": "三枝れい",
       "video_count": 8,
       "url": "https://ja7play.com/tw/category/actor/%E4%B8%89%E6%9E%9D%E3%82%8C%E3%81%84"
@@ -2734,11 +2744,6 @@
       "url": "https://ja7play.com/tw/category/actor/%E4%BB%8A%E7%94%B0%E5%85%89"
     },
     {
-      "name": "伊東沙蘭",
-      "video_count": 8,
-      "url": "https://ja7play.com/tw/category/actor/%E4%BC%8A%E6%9D%B1%E6%B2%99%E8%98%AD"
-    },
-    {
       "name": "佐野葉月",
       "video_count": 8,
       "url": "https://ja7play.com/tw/category/actor/%E4%BD%90%E9%87%8E%E8%91%89%E6%9C%88"
@@ -2747,6 +2752,11 @@
       "name": "入田真綾",
       "video_count": 8,
       "url": "https://ja7play.com/tw/category/actor/%E5%85%A5%E7%94%B0%E7%9C%9F%E7%B6%BE"
+    },
+    {
+      "name": "冬木舞",
+      "video_count": 8,
+      "url": "https://ja7play.com/tw/category/actor/%E5%86%AC%E6%9C%A8%E8%88%9E"
     },
     {
       "name": "及川海",
@@ -2929,11 +2939,6 @@
       "url": "https://ja7play.com/tw/category/actor/%E3%83%9E%E3%83%AA%E3%82%A2%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3"
     },
     {
-      "name": "一場麗香",
-      "video_count": 7,
-      "url": "https://ja7play.com/tw/category/actor/%E4%B8%80%E5%A0%B4%E9%BA%97%E9%A6%99"
-    },
-    {
       "name": "三咲まゆ",
       "video_count": 7,
       "url": "https://ja7play.com/tw/category/actor/%E4%B8%89%E5%92%B2%E3%81%BE%E3%82%86"
@@ -2962,11 +2967,6 @@
       "name": "倖田李梨（倖田美梨、岩下美季）",
       "video_count": 7,
       "url": "https://ja7play.com/tw/category/actor/%E5%80%96%E7%94%B0%E6%9D%8E%E6%A2%A8%EF%BC%88%E5%80%96%E7%94%B0%E7%BE%8E%E6%A2%A8%E3%80%81%E5%B2%A9%E4%B8%8B%E7%BE%8E%E5%AD%A3%EF%BC%89"
-    },
-    {
-      "name": "冬木舞",
-      "video_count": 7,
-      "url": "https://ja7play.com/tw/category/actor/%E5%86%AC%E6%9C%A8%E8%88%9E"
     },
     {
       "name": "前乃菜々",
