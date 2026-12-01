@@ -1,6 +1,6 @@
 {
   "source": "https://ja7play.com",
-  "updated": "2026-11-30T00:00:17.759Z",
+  "updated": "2026-12-01T00:00:18.315Z",
   "count": 100,
   "data": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "name": "MOODYZ",
-      "video_count": 1086,
+      "video_count": 1093,
       "url": "https://ja7play.com/tw/category/manufacturer/MOODYZ"
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "name": "IDEA POCKET",
-      "video_count": 429,
+      "video_count": 436,
       "url": "https://ja7play.com/tw/category/manufacturer/IDEA%20POCKET"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "name": "ATTACKERS",
-      "video_count": 380,
+      "video_count": 384,
       "url": "https://ja7play.com/tw/category/manufacturer/ATTACKERS"
     },
     {
@@ -84,14 +84,19 @@
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%BB%E3%83%AC%E3%83%96%E3%81%AE%E5%8F%8B"
     },
     {
+      "name": "Fitch",
+      "video_count": 230,
+      "url": "https://ja7play.com/tw/category/manufacturer/Fitch"
+    },
+    {
       "name": "本中",
       "video_count": 228,
       "url": "https://ja7play.com/tw/category/manufacturer/%E6%9C%AC%E4%B8%AD"
     },
     {
-      "name": "Fitch",
-      "video_count": 227,
-      "url": "https://ja7play.com/tw/category/manufacturer/Fitch"
+      "name": "kawaii",
+      "video_count": 202,
+      "url": "https://ja7play.com/tw/category/manufacturer/kawaii"
     },
     {
       "name": "溜池五郎",
@@ -99,19 +104,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/%E6%BA%9C%E6%B1%A0%E4%BA%94%E9%83%8E"
     },
     {
-      "name": "kawaii",
-      "video_count": 199,
-      "url": "https://ja7play.com/tw/category/manufacturer/kawaii"
+      "name": "WANZ",
+      "video_count": 181,
+      "url": "https://ja7play.com/tw/category/manufacturer/WANZ"
     },
     {
       "name": "PREMIUM",
       "video_count": 180,
       "url": "https://ja7play.com/tw/category/manufacturer/PREMIUM"
-    },
-    {
-      "name": "WANZ",
-      "video_count": 180,
-      "url": "https://ja7play.com/tw/category/manufacturer/WANZ"
     },
     {
       "name": "無垢",
