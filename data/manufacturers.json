@@ -1,11 +1,11 @@
 {
   "source": "https://ja7play.com",
-  "updated": "2026-12-02T00:00:17.701Z",
+  "updated": "2026-12-03T00:00:18.673Z",
   "count": 100,
   "data": [
     {
       "name": "ABSOLUTELY FANTASIA",
-      "video_count": 1406,
+      "video_count": 1407,
       "url": "https://ja7play.com/tw/category/manufacturer/ABSOLUTELY%20FANTASIA"
     },
     {
@@ -45,7 +45,7 @@
     },
     {
       "name": "ATTACKERS",
-      "video_count": 393,
+      "video_count": 394,
       "url": "https://ja7play.com/tw/category/manufacturer/ATTACKERS"
     },
     {
@@ -134,6 +134,11 @@
       "url": "https://ja7play.com/tw/category/manufacturer/First%20Star"
     },
     {
+      "name": "S-Cute",
+      "video_count": 154,
+      "url": "https://ja7play.com/tw/category/manufacturer/S-Cute"
+    },
+    {
       "name": "ロイヤル",
       "video_count": 151,
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB"
@@ -142,11 +147,6 @@
       "name": "オーロラプロジェクト・アネックス",
       "video_count": 150,
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%BB%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9"
-    },
-    {
-      "name": "S-Cute",
-      "video_count": 149,
-      "url": "https://ja7play.com/tw/category/manufacturer/S-Cute"
     },
     {
       "name": "RUBY",
@@ -195,7 +195,7 @@
     },
     {
       "name": "桃太郎映像出版",
-      "video_count": 107,
+      "video_count": 110,
       "url": "https://ja7play.com/tw/category/manufacturer/%E6%A1%83%E5%A4%AA%E9%83%8E%E6%98%A0%E5%83%8F%E5%87%BA%E7%89%88"
     },
     {
@@ -225,7 +225,7 @@
     },
     {
       "name": "mercury（マーキュリー）",
-      "video_count": 80,
+      "video_count": 81,
       "url": "https://ja7play.com/tw/category/manufacturer/mercury%EF%BC%88%E3%83%9E%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%BC%EF%BC%89"
     },
     {
@@ -244,14 +244,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%97%E3%83%A9%E3%83%A0"
     },
     {
+      "name": "グローバルメディアエンタテインメント",
+      "video_count": 71,
+      "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88"
+    },
+    {
       "name": "intec inc",
       "video_count": 70,
       "url": "https://ja7play.com/tw/category/manufacturer/intec%20inc"
-    },
-    {
-      "name": "グローバルメディアエンタテインメント",
-      "video_count": 70,
-      "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88"
     },
     {
       "name": "h.m.p",
@@ -339,14 +339,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/%E8%A6%AA%E7%88%B6%E3%81%AE%E5%80%8B%E6%92%AE"
     },
     {
+      "name": "DREAM TICKET",
+      "video_count": 48,
+      "url": "https://ja7play.com/tw/category/manufacturer/DREAM%20TICKET"
+    },
+    {
       "name": "シネマジック",
       "video_count": 48,
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%B7%E3%83%8D%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF"
-    },
-    {
-      "name": "DREAM TICKET",
-      "video_count": 47,
-      "url": "https://ja7play.com/tw/category/manufacturer/DREAM%20TICKET"
     },
     {
       "name": "aircontrol",
