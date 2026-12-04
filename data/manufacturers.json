@@ -1,11 +1,11 @@
 {
   "source": "https://ja7play.com",
-  "updated": "2026-12-03T00:00:18.673Z",
+  "updated": "2026-12-04T00:00:17.835Z",
   "count": 100,
   "data": [
     {
       "name": "ABSOLUTELY FANTASIA",
-      "video_count": 1407,
+      "video_count": 1412,
       "url": "https://ja7play.com/tw/category/manufacturer/ABSOLUTELY%20FANTASIA"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "無資料",
-      "video_count": 745,
+      "video_count": 749,
       "url": "https://ja7play.com/tw/category/manufacturer/%E7%84%A1%E8%B3%87%E6%96%99"
     },
     {
@@ -64,14 +64,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/VENUS"
     },
     {
+      "name": "gloryquest",
+      "video_count": 265,
+      "url": "https://ja7play.com/tw/category/manufacturer/gloryquest"
+    },
+    {
       "name": "水晶映像",
       "video_count": 262,
       "url": "https://ja7play.com/tw/category/manufacturer/%E6%B0%B4%E6%99%B6%E6%98%A0%E5%83%8F"
-    },
-    {
-      "name": "gloryquest",
-      "video_count": 261,
-      "url": "https://ja7play.com/tw/category/manufacturer/gloryquest"
     },
     {
       "name": "TAKARA",
@@ -124,14 +124,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/rebecca"
     },
     {
+      "name": "First Star",
+      "video_count": 163,
+      "url": "https://ja7play.com/tw/category/manufacturer/First%20Star"
+    },
+    {
       "name": "E-BODY",
       "video_count": 160,
       "url": "https://ja7play.com/tw/category/manufacturer/E-BODY"
-    },
-    {
-      "name": "First Star",
-      "video_count": 159,
-      "url": "https://ja7play.com/tw/category/manufacturer/First%20Star"
     },
     {
       "name": "S-Cute",
@@ -150,7 +150,7 @@
     },
     {
       "name": "RUBY",
-      "video_count": 141,
+      "video_count": 144,
       "url": "https://ja7play.com/tw/category/manufacturer/RUBY"
     },
     {
@@ -179,6 +179,11 @@
       "url": "https://ja7play.com/tw/category/manufacturer/DEEPS"
     },
     {
+      "name": "funcity/妄想族",
+      "video_count": 115,
+      "url": "https://ja7play.com/tw/category/manufacturer/funcity%2F%E5%A6%84%E6%83%B3%E6%97%8F"
+    },
+    {
       "name": "マザー",
       "video_count": 113,
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%9E%E3%82%B6%E3%83%BC"
@@ -187,11 +192,6 @@
       "name": "MAX-A",
       "video_count": 110,
       "url": "https://ja7play.com/tw/category/manufacturer/MAX-A"
-    },
-    {
-      "name": "funcity/妄想族",
-      "video_count": 110,
-      "url": "https://ja7play.com/tw/category/manufacturer/funcity%2F%E5%A6%84%E6%83%B3%E6%97%8F"
     },
     {
       "name": "桃太郎映像出版",
@@ -234,14 +234,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/ALICE%20JAPAN"
     },
     {
+      "name": "プラム",
+      "video_count": 73,
+      "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%97%E3%83%A9%E3%83%A0"
+    },
+    {
       "name": "えむっ娘ラボ",
       "video_count": 72,
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%81%88%E3%82%80%E3%81%A3%E5%A8%98%E3%83%A9%E3%83%9C"
-    },
-    {
-      "name": "プラム",
-      "video_count": 72,
-      "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%97%E3%83%A9%E3%83%A0"
     },
     {
       "name": "グローバルメディアエンタテインメント",
@@ -249,29 +249,29 @@
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88"
     },
     {
+      "name": "h.m.p",
+      "video_count": 70,
+      "url": "https://ja7play.com/tw/category/manufacturer/h.m.p"
+    },
+    {
       "name": "intec inc",
       "video_count": 70,
       "url": "https://ja7play.com/tw/category/manufacturer/intec%20inc"
     },
     {
-      "name": "h.m.p",
+      "name": "グローバルメディアアネックス",
       "video_count": 68,
-      "url": "https://ja7play.com/tw/category/manufacturer/h.m.p"
+      "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9"
     },
     {
-      "name": "グローバルメディアアネックス",
+      "name": "WAAP",
       "video_count": 67,
-      "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9"
+      "url": "https://ja7play.com/tw/category/manufacturer/WAAP"
     },
     {
       "name": "M&#039;s Video",
       "video_count": 66,
       "url": "https://ja7play.com/tw/category/manufacturer/M%26%23039%3Bs%20Video"
-    },
-    {
-      "name": "WAAP",
-      "video_count": 66,
-      "url": "https://ja7play.com/tw/category/manufacturer/WAAP"
     },
     {
       "name": "ksb企画/エマニエル",
@@ -290,7 +290,7 @@
     },
     {
       "name": "かぐや姫pt/妄想族",
-      "video_count": 60,
+      "video_count": 61,
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%81%8B%E3%81%90%E3%82%84%E5%A7%ABpt%2F%E5%A6%84%E6%83%B3%E6%97%8F"
     },
     {
@@ -305,7 +305,7 @@
     },
     {
       "name": "marrion",
-      "video_count": 57,
+      "video_count": 59,
       "url": "https://ja7play.com/tw/category/manufacturer/marrion"
     },
     {
@@ -334,14 +334,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%9F%E3%83%AB"
     },
     {
+      "name": "DREAM TICKET",
+      "video_count": 50,
+      "url": "https://ja7play.com/tw/category/manufacturer/DREAM%20TICKET"
+    },
+    {
       "name": "親父の個撮",
       "video_count": 49,
       "url": "https://ja7play.com/tw/category/manufacturer/%E8%A6%AA%E7%88%B6%E3%81%AE%E5%80%8B%E6%92%AE"
-    },
-    {
-      "name": "DREAM TICKET",
-      "video_count": 48,
-      "url": "https://ja7play.com/tw/category/manufacturer/DREAM%20TICKET"
     },
     {
       "name": "シネマジック",
@@ -354,6 +354,11 @@
       "url": "https://ja7play.com/tw/category/manufacturer/aircontrol"
     },
     {
+      "name": "メディアブランド",
+      "video_count": 46,
+      "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89"
+    },
+    {
       "name": "KARMA",
       "video_count": 45,
       "url": "https://ja7play.com/tw/category/manufacturer/KARMA"
@@ -364,14 +369,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%9F%E3%82%BB%E3%82%B9%E3%81%AE%E7%B4%A0%E9%A1%94%2F%E3%82%A8%E3%83%9E%E3%83%8B%E3%82%A8%E3%83%AB"
     },
     {
-      "name": "メディアブランド",
-      "video_count": 45,
-      "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89"
-    },
-    {
       "name": "デジタルアーク",
       "video_count": 44,
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%82%A2%E3%83%BC%E3%82%AF"
+    },
+    {
+      "name": "m男パラダイス",
+      "video_count": 43,
+      "url": "https://ja7play.com/tw/category/manufacturer/m%E7%94%B7%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9"
     },
     {
       "name": "オルスタックソフト",
@@ -379,24 +384,19 @@
       "url": "https://ja7play.com/tw/category/manufacturer/%E3%82%AA%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AF%E3%82%BD%E3%83%95%E3%83%88"
     },
     {
-      "name": "m男パラダイス",
-      "video_count": 42,
-      "url": "https://ja7play.com/tw/category/manufacturer/m%E7%94%B7%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9"
-    },
-    {
       "name": "faプロ",
       "video_count": 41,
       "url": "https://ja7play.com/tw/category/manufacturer/fa%E3%83%97%E3%83%AD"
     },
     {
+      "name": "halentino/妄想族",
+      "video_count": 41,
+      "url": "https://ja7play.com/tw/category/manufacturer/halentino%2F%E5%A6%84%E6%83%B3%E6%97%8F"
+    },
+    {
       "name": "Hibino",
       "video_count": 40,
       "url": "https://ja7play.com/tw/category/manufacturer/Hibino"
-    },
-    {
-      "name": "halentino/妄想族",
-      "video_count": 40,
-      "url": "https://ja7play.com/tw/category/manufacturer/halentino%2F%E5%A6%84%E6%83%B3%E6%97%8F"
     },
     {
       "name": "ネクスト",
@@ -464,14 +464,14 @@
       "url": "https://ja7play.com/tw/category/manufacturer/TRANS%20CLUB"
     },
     {
+      "name": "faleno",
+      "video_count": 31,
+      "url": "https://ja7play.com/tw/category/manufacturer/faleno"
+    },
+    {
       "name": "K.M.P.",
       "video_count": 30,
       "url": "https://ja7play.com/tw/category/manufacturer/K.M.P."
-    },
-    {
-      "name": "faleno",
-      "video_count": 30,
-      "url": "https://ja7play.com/tw/category/manufacturer/faleno"
     },
     {
       "name": "prestige",
