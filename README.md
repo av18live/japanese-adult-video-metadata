@@ -4,16 +4,16 @@ This repository contains structured metadata for Japanese adult videos, maintain
 
 ## Data Source
 
-All data is sourced from [JavPlay.tv](https://ja7play.com) - A free Japanese adult video streaming platform.
+All data is sourced from [JavPlay.tv](https://ja8play.com) - A free Japanese adult video streaming platform.
 
 ## Available Data
 
 | File | Description | Records |
 |------|-------------|---------|
-| [videos.json](data/videos.json) | Latest video metadata | 2898 |
-| [actors.json](data/actors.json) | Actor/Actress list | 2301 |
+| [videos.json](data/videos.json) | Latest video metadata | 2919 |
+| [actors.json](data/actors.json) | Actor/Actress list | 2303 |
 | [manufacturers.json](data/manufacturers.json) | Studio/Manufacturer list | 100 |
-| [tags.json](data/tags.json) | Category tags | 405 |
+| [tags.json](data/tags.json) | Category tags | 406 |
 
 ## Data Format
 
@@ -21,7 +21,7 @@ Each JSON file follows this structure:
 
 ```json
 {
-  "source": "https://ja7play.com",
+  "source": "https://ja8play.com",
   "updated": "ISO 8601 timestamp",
   "count": 100,
   "data": [...]
@@ -42,6 +42,6 @@ The metadata in this repository is provided under [CC BY 4.0](https://creativeco
 
 ---
 
-**Last Updated:** 2026-12-05T00:00:19.141Z
+**Last Updated:** 2026-12-06T00:00:21.299Z
 
-**Total Records:** 5704
+**Total Records:** 5728
