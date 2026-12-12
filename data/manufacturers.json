@@ -1,36 +1,36 @@
 {
   "source": "https://ja8play.com",
-  "updated": "2026-12-11T00:00:15.438Z",
+  "updated": "2026-12-12T00:00:16.610Z",
   "count": 100,
   "data": [
     {
       "name": "ABSOLUTELY FANTASIA",
-      "video_count": 1420,
+      "video_count": 1425,
       "url": "https://ja8play.com/tw/category/manufacturer/ABSOLUTELY%20FANTASIA"
     },
     {
       "name": "瑪丹娜",
-      "video_count": 1124,
+      "video_count": 1125,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%91%AA%E4%B8%B9%E5%A8%9C"
     },
     {
       "name": "MOODYZ",
-      "video_count": 1098,
+      "video_count": 1099,
       "url": "https://ja8play.com/tw/category/manufacturer/MOODYZ"
     },
     {
       "name": "無資料",
-      "video_count": 755,
+      "video_count": 759,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%84%A1%E8%B3%87%E6%96%99"
     },
     {
       "name": "S1 Style",
-      "video_count": 745,
+      "video_count": 746,
       "url": "https://ja8play.com/tw/category/manufacturer/S1%20Style"
     },
     {
       "name": "SOD",
-      "video_count": 591,
+      "video_count": 592,
       "url": "https://ja8play.com/tw/category/manufacturer/SOD"
     },
     {
@@ -50,12 +50,12 @@
     },
     {
       "name": "センタービレッジ",
-      "video_count": 364,
+      "video_count": 371,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%93%E3%83%AC%E3%83%83%E3%82%B8"
     },
     {
       "name": "プラネットプラス",
-      "video_count": 343,
+      "video_count": 347,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88%E3%83%97%E3%83%A9%E3%82%B9"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "name": "gloryquest",
-      "video_count": 266,
+      "video_count": 267,
       "url": "https://ja8play.com/tw/category/manufacturer/gloryquest"
     },
     {
@@ -75,12 +75,12 @@
     },
     {
       "name": "TAKARA",
-      "video_count": 248,
+      "video_count": 252,
       "url": "https://ja8play.com/tw/category/manufacturer/TAKARA"
     },
     {
       "name": "セレブの友",
-      "video_count": 243,
+      "video_count": 248,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%BB%E3%83%AC%E3%83%96%E3%81%AE%E5%8F%8B"
     },
     {
@@ -259,14 +259,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/intec%20inc"
     },
     {
+      "name": "グローバルメディアアネックス",
+      "video_count": 70,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9"
+    },
+    {
       "name": "WAAP",
       "video_count": 68,
       "url": "https://ja8play.com/tw/category/manufacturer/WAAP"
-    },
-    {
-      "name": "グローバルメディアアネックス",
-      "video_count": 68,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9"
     },
     {
       "name": "M&#039;s Video",
@@ -339,14 +339,19 @@
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%9F%E3%83%AB"
     },
     {
+      "name": "シネマジック",
+      "video_count": 49,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B7%E3%83%8D%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF"
+    },
+    {
       "name": "親父の個撮",
       "video_count": 49,
       "url": "https://ja8play.com/tw/category/manufacturer/%E8%A6%AA%E7%88%B6%E3%81%AE%E5%80%8B%E6%92%AE"
     },
     {
-      "name": "シネマジック",
-      "video_count": 48,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B7%E3%83%8D%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF"
+      "name": "KARMA",
+      "video_count": 46,
+      "url": "https://ja8play.com/tw/category/manufacturer/KARMA"
     },
     {
       "name": "aircontrol",
@@ -357,11 +362,6 @@
       "name": "メディアブランド",
       "video_count": 46,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89"
-    },
-    {
-      "name": "KARMA",
-      "video_count": 45,
-      "url": "https://ja8play.com/tw/category/manufacturer/KARMA"
     },
     {
       "name": "ミセスの素顔/エマニエル",
@@ -429,14 +429,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/megami"
     },
     {
+      "name": "mr.michiru",
+      "video_count": 36,
+      "url": "https://ja8play.com/tw/category/manufacturer/mr.michiru"
+    },
+    {
       "name": "オリンポス",
       "video_count": 36,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%9D%E3%82%B9"
-    },
-    {
-      "name": "mr.michiru",
-      "video_count": 34,
-      "url": "https://ja8play.com/tw/category/manufacturer/mr.michiru"
     },
     {
       "name": "NON",
