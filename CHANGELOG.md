@@ -2,10 +2,10 @@
 
 All notable updates to this dataset will be documented in this file.
 
-## 2026-12-13 00:00:20 UTC
+## 2026-12-14 00:00:20 UTC
 
-- 📹 **Videos**: No new videos (Total: 241)
-- 👤 **Actors**: 2316 entries
+- 📹 **Videos**: Added 47 new videos (Total: 288)
+- 👤 **Actors**: 2322 entries
 - 🏭 **Manufacturers**: 100 entries
 - 🏷️ **Tags**: 406 entries
 
