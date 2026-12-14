@@ -1,11 +1,11 @@
 {
   "source": "https://ja8play.com",
-  "updated": "2026-12-13T00:00:15.683Z",
+  "updated": "2026-12-14T00:00:16.309Z",
   "count": 100,
   "data": [
     {
       "name": "ABSOLUTELY FANTASIA",
-      "video_count": 1425,
+      "video_count": 1426,
       "url": "https://ja8play.com/tw/category/manufacturer/ABSOLUTELY%20FANTASIA"
     },
     {
@@ -15,12 +15,12 @@
     },
     {
       "name": "MOODYZ",
-      "video_count": 1099,
+      "video_count": 1107,
       "url": "https://ja8play.com/tw/category/manufacturer/MOODYZ"
     },
     {
       "name": "無資料",
-      "video_count": 759,
+      "video_count": 762,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%84%A1%E8%B3%87%E6%96%99"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "name": "SOD",
-      "video_count": 592,
+      "video_count": 597,
       "url": "https://ja8play.com/tw/category/manufacturer/SOD"
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "name": "VENUS",
-      "video_count": 277,
+      "video_count": 281,
       "url": "https://ja8play.com/tw/category/manufacturer/VENUS"
     },
     {
@@ -100,8 +100,13 @@
     },
     {
       "name": "溜池五郎",
-      "video_count": 202,
+      "video_count": 203,
       "url": "https://ja8play.com/tw/category/manufacturer/%E6%BA%9C%E6%B1%A0%E4%BA%94%E9%83%8E"
+    },
+    {
+      "name": "PREMIUM",
+      "video_count": 186,
+      "url": "https://ja8play.com/tw/category/manufacturer/PREMIUM"
     },
     {
       "name": "WANZ",
@@ -109,9 +114,9 @@
       "url": "https://ja8play.com/tw/category/manufacturer/WANZ"
     },
     {
-      "name": "PREMIUM",
-      "video_count": 181,
-      "url": "https://ja8play.com/tw/category/manufacturer/PREMIUM"
+      "name": "無垢",
+      "video_count": 173,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E7%84%A1%E5%9E%A2"
     },
     {
       "name": "rebecca",
@@ -119,19 +124,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/rebecca"
     },
     {
-      "name": "無垢",
-      "video_count": 168,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E7%84%A1%E5%9E%A2"
+      "name": "E-BODY",
+      "video_count": 164,
+      "url": "https://ja8play.com/tw/category/manufacturer/E-BODY"
     },
     {
       "name": "First Star",
       "video_count": 164,
       "url": "https://ja8play.com/tw/category/manufacturer/First%20Star"
-    },
-    {
-      "name": "E-BODY",
-      "video_count": 160,
-      "url": "https://ja8play.com/tw/category/manufacturer/E-BODY"
     },
     {
       "name": "ロイヤル",
@@ -170,18 +170,18 @@
     },
     {
       "name": "OPPAI",
-      "video_count": 119,
+      "video_count": 122,
       "url": "https://ja8play.com/tw/category/manufacturer/OPPAI"
+    },
+    {
+      "name": "DEEPS",
+      "video_count": 119,
+      "url": "https://ja8play.com/tw/category/manufacturer/DEEPS"
     },
     {
       "name": "マザー",
       "video_count": 118,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%9E%E3%82%B6%E3%83%BC"
-    },
-    {
-      "name": "DEEPS",
-      "video_count": 117,
-      "url": "https://ja8play.com/tw/category/manufacturer/DEEPS"
     },
     {
       "name": "MAX-A",
@@ -264,14 +264,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9"
     },
     {
+      "name": "M&#039;s Video",
+      "video_count": 68,
+      "url": "https://ja8play.com/tw/category/manufacturer/M%26%23039%3Bs%20Video"
+    },
+    {
       "name": "WAAP",
       "video_count": 68,
       "url": "https://ja8play.com/tw/category/manufacturer/WAAP"
-    },
-    {
-      "name": "M&#039;s Video",
-      "video_count": 67,
-      "url": "https://ja8play.com/tw/category/manufacturer/M%26%23039%3Bs%20Video"
     },
     {
       "name": "ksb企画/エマニエル",
@@ -389,6 +389,11 @@
       "url": "https://ja8play.com/tw/category/manufacturer/Hibino"
     },
     {
+      "name": "ネクスト",
+      "video_count": 42,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%8D%E3%82%AF%E3%82%B9%E3%83%88"
+    },
+    {
       "name": "faプロ",
       "video_count": 41,
       "url": "https://ja8play.com/tw/category/manufacturer/fa%E3%83%97%E3%83%AD"
@@ -397,11 +402,6 @@
       "name": "halentino/妄想族",
       "video_count": 41,
       "url": "https://ja8play.com/tw/category/manufacturer/halentino%2F%E5%A6%84%E6%83%B3%E6%97%8F"
-    },
-    {
-      "name": "ネクスト",
-      "video_count": 40,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%8D%E3%82%AF%E3%82%B9%E3%83%88"
     },
     {
       "name": "バビロン/妄想族",
@@ -444,6 +444,11 @@
       "url": "https://ja8play.com/tw/category/manufacturer/NON"
     },
     {
+      "name": "faleno",
+      "video_count": 33,
+      "url": "https://ja8play.com/tw/category/manufacturer/faleno"
+    },
+    {
       "name": "hsoda",
       "video_count": 33,
       "url": "https://ja8play.com/tw/category/manufacturer/hsoda"
@@ -452,11 +457,6 @@
       "name": "熟女塾/エマニエル",
       "video_count": 33,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%86%9F%E5%A5%B3%E5%A1%BE%2F%E3%82%A8%E3%83%9E%E3%83%8B%E3%82%A8%E3%83%AB"
-    },
-    {
-      "name": "faleno",
-      "video_count": 32,
-      "url": "https://ja8play.com/tw/category/manufacturer/faleno"
     },
     {
       "name": "光夜蝶",
