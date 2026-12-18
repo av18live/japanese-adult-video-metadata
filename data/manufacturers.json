@@ -1,6 +1,6 @@
 {
   "source": "https://ja8play.com",
-  "updated": "2026-12-17T00:00:14.824Z",
+  "updated": "2026-12-18T00:00:18.018Z",
   "count": 100,
   "data": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "無資料",
-      "video_count": 764,
+      "video_count": 765,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%84%A1%E8%B3%87%E6%96%99"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "name": "SOD",
-      "video_count": 597,
+      "video_count": 604,
       "url": "https://ja8play.com/tw/category/manufacturer/SOD"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "name": "gloryquest",
-      "video_count": 267,
+      "video_count": 269,
       "url": "https://ja8play.com/tw/category/manufacturer/gloryquest"
     },
     {
@@ -134,14 +134,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/First%20Star"
     },
     {
+      "name": "S-Cute",
+      "video_count": 157,
+      "url": "https://ja8play.com/tw/category/manufacturer/S-Cute"
+    },
+    {
       "name": "ロイヤル",
       "video_count": 156,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB"
-    },
-    {
-      "name": "S-Cute",
-      "video_count": 155,
-      "url": "https://ja8play.com/tw/category/manufacturer/S-Cute"
     },
     {
       "name": "オーロラプロジェクト・アネックス",
@@ -199,14 +199,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/%E6%A1%83%E5%A4%AA%E9%83%8E%E6%98%A0%E5%83%8F%E5%87%BA%E7%89%88"
     },
     {
+      "name": "ドグマ",
+      "video_count": 105,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%89%E3%82%B0%E3%83%9E"
+    },
+    {
       "name": "ながえスタイル",
       "video_count": 102,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%81%AA%E3%81%8C%E3%81%88%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB"
-    },
-    {
-      "name": "ドグマ",
-      "video_count": 101,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%89%E3%82%B0%E3%83%9E"
     },
     {
       "name": "ABC/妄想族",
@@ -389,14 +389,19 @@
       "url": "https://ja8play.com/tw/category/manufacturer/Hibino"
     },
     {
+      "name": "faプロ",
+      "video_count": 42,
+      "url": "https://ja8play.com/tw/category/manufacturer/fa%E3%83%97%E3%83%AD"
+    },
+    {
       "name": "ネクスト",
       "video_count": 42,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%8D%E3%82%AF%E3%82%B9%E3%83%88"
     },
     {
-      "name": "faプロ",
+      "name": "dahlia",
       "video_count": 41,
-      "url": "https://ja8play.com/tw/category/manufacturer/fa%E3%83%97%E3%83%AD"
+      "url": "https://ja8play.com/tw/category/manufacturer/dahlia"
     },
     {
       "name": "halentino/妄想族",
@@ -404,13 +409,8 @@
       "url": "https://ja8play.com/tw/category/manufacturer/halentino%2F%E5%A6%84%E6%83%B3%E6%97%8F"
     },
     {
-      "name": "dahlia",
-      "video_count": 40,
-      "url": "https://ja8play.com/tw/category/manufacturer/dahlia"
-    },
-    {
       "name": "バビロン/妄想族",
-      "video_count": 40,
+      "video_count": 41,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%90%E3%83%93%E3%83%AD%E3%83%B3%2F%E5%A6%84%E6%83%B3%E6%97%8F"
     },
     {
@@ -439,14 +439,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%9D%E3%82%B9"
     },
     {
+      "name": "faleno",
+      "video_count": 34,
+      "url": "https://ja8play.com/tw/category/manufacturer/faleno"
+    },
+    {
       "name": "NON",
       "video_count": 33,
       "url": "https://ja8play.com/tw/category/manufacturer/NON"
-    },
-    {
-      "name": "faleno",
-      "video_count": 33,
-      "url": "https://ja8play.com/tw/category/manufacturer/faleno"
     },
     {
       "name": "hsoda",
