@@ -11,7 +11,7 @@ All data is sourced from [JavPlay.tv](https://ja8play.com) - A free Japanese adu
 | File | Description | Records |
 |------|-------------|---------|
 | [videos.json](data/videos.json) | Latest video metadata | 374 |
-| [actors.json](data/actors.json) | Actor/Actress list | 2330 |
+| [actors.json](data/actors.json) | Actor/Actress list | 2335 |
 | [manufacturers.json](data/manufacturers.json) | Studio/Manufacturer list | 100 |
 | [tags.json](data/tags.json) | Category tags | 406 |
 
@@ -42,6 +42,6 @@ The metadata in this repository is provided under [CC BY 4.0](https://creativeco
 
 ---
 
-**Last Updated:** 2026-12-20T00:00:19.233Z
+**Last Updated:** 2026-12-21T00:00:19.769Z
 
-**Total Records:** 3210
+**Total Records:** 3215
