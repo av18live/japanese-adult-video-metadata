@@ -1,16 +1,16 @@
 {
   "source": "https://ja8play.com",
-  "updated": "2026-12-27T00:00:16.751Z",
+  "updated": "2026-12-28T00:00:15.408Z",
   "count": 100,
   "data": [
     {
       "name": "ABSOLUTELY FANTASIA",
-      "video_count": 1442,
+      "video_count": 1445,
       "url": "https://ja8play.com/tw/category/manufacturer/ABSOLUTELY%20FANTASIA"
     },
     {
       "name": "瑪丹娜",
-      "video_count": 1146,
+      "video_count": 1147,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%91%AA%E4%B8%B9%E5%A8%9C"
     },
     {
@@ -20,7 +20,7 @@
     },
     {
       "name": "無資料",
-      "video_count": 774,
+      "video_count": 776,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%84%A1%E8%B3%87%E6%96%99"
     },
     {
@@ -35,7 +35,7 @@
     },
     {
       "name": "IDEA POCKET",
-      "video_count": 448,
+      "video_count": 449,
       "url": "https://ja8play.com/tw/category/manufacturer/IDEA%20POCKET"
     },
     {
@@ -85,17 +85,17 @@
     },
     {
       "name": "Fitch",
-      "video_count": 232,
+      "video_count": 233,
       "url": "https://ja8play.com/tw/category/manufacturer/Fitch"
     },
     {
       "name": "本中",
-      "video_count": 230,
+      "video_count": 231,
       "url": "https://ja8play.com/tw/category/manufacturer/%E6%9C%AC%E4%B8%AD"
     },
     {
       "name": "溜池五郎",
-      "video_count": 211,
+      "video_count": 212,
       "url": "https://ja8play.com/tw/category/manufacturer/%E6%BA%9C%E6%B1%A0%E4%BA%94%E9%83%8E"
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "name": "PREMIUM",
-      "video_count": 187,
+      "video_count": 188,
       "url": "https://ja8play.com/tw/category/manufacturer/PREMIUM"
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "name": "無垢",
-      "video_count": 176,
+      "video_count": 177,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%84%A1%E5%9E%A2"
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "name": "E-BODY",
-      "video_count": 167,
+      "video_count": 168,
       "url": "https://ja8play.com/tw/category/manufacturer/E-BODY"
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "name": "RUBY",
-      "video_count": 146,
+      "video_count": 147,
       "url": "https://ja8play.com/tw/category/manufacturer/RUBY"
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "name": "OPPAI",
-      "video_count": 123,
+      "video_count": 124,
       "url": "https://ja8play.com/tw/category/manufacturer/OPPAI"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "name": "痴女ヘブン",
-      "video_count": 87,
+      "video_count": 88,
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%97%B4%E5%A5%B3%E3%83%98%E3%83%96%E3%83%B3"
     },
     {
@@ -234,19 +234,24 @@
       "url": "https://ja8play.com/tw/category/manufacturer/ALICE%20JAPAN"
     },
     {
+      "name": "えむっ娘ラボ",
+      "video_count": 76,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E3%81%88%E3%82%80%E3%81%A3%E5%A8%98%E3%83%A9%E3%83%9C"
+    },
+    {
       "name": "プラム",
       "video_count": 76,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%97%E3%83%A9%E3%83%A0"
     },
     {
-      "name": "えむっ娘ラボ",
-      "video_count": 75,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E3%81%88%E3%82%80%E3%81%A3%E5%A8%98%E3%83%A9%E3%83%9C"
-    },
-    {
       "name": "グローバルメディアエンタテインメント",
       "video_count": 73,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88"
+    },
+    {
+      "name": "intec inc",
+      "video_count": 72,
+      "url": "https://ja8play.com/tw/category/manufacturer/intec%20inc"
     },
     {
       "name": "h.m.p",
@@ -259,13 +264,8 @@
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9"
     },
     {
-      "name": "intec inc",
-      "video_count": 70,
-      "url": "https://ja8play.com/tw/category/manufacturer/intec%20inc"
-    },
-    {
       "name": "M&#039;s Video",
-      "video_count": 68,
+      "video_count": 69,
       "url": "https://ja8play.com/tw/category/manufacturer/M%26%23039%3Bs%20Video"
     },
     {
@@ -305,7 +305,7 @@
     },
     {
       "name": "ROOKIE",
-      "video_count": 59,
+      "video_count": 60,
       "url": "https://ja8play.com/tw/category/manufacturer/ROOKIE"
     },
     {
@@ -339,14 +339,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/DREAM%20TICKET"
     },
     {
+      "name": "メディアブランド",
+      "video_count": 51,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89"
+    },
+    {
       "name": "シネマジック",
       "video_count": 50,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B7%E3%83%8D%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF"
-    },
-    {
-      "name": "メディアブランド",
-      "video_count": 49,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89"
     },
     {
       "name": "親父の個撮",
@@ -359,14 +359,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/aircontrol"
     },
     {
+      "name": "dahlia",
+      "video_count": 47,
+      "url": "https://ja8play.com/tw/category/manufacturer/dahlia"
+    },
+    {
       "name": "KARMA",
       "video_count": 46,
       "url": "https://ja8play.com/tw/category/manufacturer/KARMA"
-    },
-    {
-      "name": "dahlia",
-      "video_count": 46,
-      "url": "https://ja8play.com/tw/category/manufacturer/dahlia"
     },
     {
       "name": "ミセスの素顔/エマニエル",
@@ -424,14 +424,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/%E7%86%9F%E5%A5%B3japan"
     },
     {
+      "name": "faleno",
+      "video_count": 38,
+      "url": "https://ja8play.com/tw/category/manufacturer/faleno"
+    },
+    {
       "name": "megami",
       "video_count": 38,
       "url": "https://ja8play.com/tw/category/manufacturer/megami"
-    },
-    {
-      "name": "faleno",
-      "video_count": 37,
-      "url": "https://ja8play.com/tw/category/manufacturer/faleno"
     },
     {
       "name": "mr.michiru",
