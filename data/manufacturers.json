@@ -1,6 +1,6 @@
 {
   "source": "https://ja8play.com",
-  "updated": "2026-12-28T00:00:15.408Z",
+  "updated": "2026-12-29T00:00:16.121Z",
   "count": 100,
   "data": [
     {
@@ -124,14 +124,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/rebecca"
     },
     {
+      "name": "First Star",
+      "video_count": 171,
+      "url": "https://ja8play.com/tw/category/manufacturer/First%20Star"
+    },
+    {
       "name": "E-BODY",
       "video_count": 168,
       "url": "https://ja8play.com/tw/category/manufacturer/E-BODY"
-    },
-    {
-      "name": "First Star",
-      "video_count": 165,
-      "url": "https://ja8play.com/tw/category/manufacturer/First%20Star"
     },
     {
       "name": "ロイヤル",
@@ -234,14 +234,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/ALICE%20JAPAN"
     },
     {
+      "name": "プラム",
+      "video_count": 77,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%97%E3%83%A9%E3%83%A0"
+    },
+    {
       "name": "えむっ娘ラボ",
       "video_count": 76,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%81%88%E3%82%80%E3%81%A3%E5%A8%98%E3%83%A9%E3%83%9C"
-    },
-    {
-      "name": "プラム",
-      "video_count": 76,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%97%E3%83%A9%E3%83%A0"
     },
     {
       "name": "グローバルメディアエンタテインメント",
@@ -334,14 +334,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/fs.knightsvisual"
     },
     {
+      "name": "メディアブランド",
+      "video_count": 52,
+      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89"
+    },
+    {
       "name": "DREAM TICKET",
       "video_count": 51,
       "url": "https://ja8play.com/tw/category/manufacturer/DREAM%20TICKET"
-    },
-    {
-      "name": "メディアブランド",
-      "video_count": 51,
-      "url": "https://ja8play.com/tw/category/manufacturer/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89"
     },
     {
       "name": "シネマジック",
@@ -350,7 +350,7 @@
     },
     {
       "name": "親父の個撮",
-      "video_count": 49,
+      "video_count": 50,
       "url": "https://ja8play.com/tw/category/manufacturer/%E8%A6%AA%E7%88%B6%E3%81%AE%E5%80%8B%E6%92%AE"
     },
     {
