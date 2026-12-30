@@ -1,6 +1,6 @@
 {
   "source": "https://ja8play.com",
-  "updated": "2026-12-29T00:00:16.121Z",
+  "updated": "2026-12-30T00:00:16.629Z",
   "count": 100,
   "data": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "name": "SOD",
-      "video_count": 611,
+      "video_count": 616,
       "url": "https://ja8play.com/tw/category/manufacturer/SOD"
     },
     {
@@ -244,14 +244,14 @@
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%81%88%E3%82%80%E3%81%A3%E5%A8%98%E3%83%A9%E3%83%9C"
     },
     {
+      "name": "intec inc",
+      "video_count": 73,
+      "url": "https://ja8play.com/tw/category/manufacturer/intec%20inc"
+    },
+    {
       "name": "グローバルメディアエンタテインメント",
       "video_count": 73,
       "url": "https://ja8play.com/tw/category/manufacturer/%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%86%E3%82%A4%E3%83%B3%E3%83%A1%E3%83%B3%E3%83%88"
-    },
-    {
-      "name": "intec inc",
-      "video_count": 72,
-      "url": "https://ja8play.com/tw/category/manufacturer/intec%20inc"
     },
     {
       "name": "h.m.p",
@@ -360,7 +360,7 @@
     },
     {
       "name": "dahlia",
-      "video_count": 47,
+      "video_count": 48,
       "url": "https://ja8play.com/tw/category/manufacturer/dahlia"
     },
     {
