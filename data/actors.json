@@ -1,6 +1,6 @@
 {
   "source": "https://ja8play.com",
-  "updated": "2026-12-29T00:00:13.433Z",
+  "updated": "2026-12-30T00:00:14.349Z",
   "count": 2351,
   "data": [
     {
@@ -135,7 +135,7 @@
     },
     {
       "name": "月野霞",
-      "video_count": 60,
+      "video_count": 61,
       "url": "https://ja8play.com/tw/category/actor/%E6%9C%88%E9%87%8E%E9%9C%9E"
     },
     {
@@ -684,6 +684,11 @@
       "url": "https://ja8play.com/tw/category/actor/%E6%B0%B4%E5%B7%9D%E6%BD%A4"
     },
     {
+      "name": "渚戀生",
+      "video_count": 26,
+      "url": "https://ja8play.com/tw/category/actor/%E6%B8%9A%E6%88%80%E7%94%9F"
+    },
+    {
       "name": "由衣陽菜",
       "video_count": 26,
       "url": "https://ja8play.com/tw/category/actor/%E7%94%B1%E8%A1%A3%E9%99%BD%E8%8F%9C"
@@ -749,6 +754,11 @@
       "url": "https://ja8play.com/tw/category/actor/%E6%9C%88%E9%87%8E%E5%84%AA%E7%92%83%E9%9F%B3"
     },
     {
+      "name": "本庄鈴",
+      "video_count": 25,
+      "url": "https://ja8play.com/tw/category/actor/%E6%9C%AC%E5%BA%84%E9%88%B4"
+    },
+    {
       "name": "東ふうか",
       "video_count": 25,
       "url": "https://ja8play.com/tw/category/actor/%E6%9D%B1%E3%81%B5%E3%81%86%E3%81%8B"
@@ -762,11 +772,6 @@
       "name": "涼森玲夢",
       "video_count": 25,
       "url": "https://ja8play.com/tw/category/actor/%E6%B6%BC%E6%A3%AE%E7%8E%B2%E5%A4%A2"
-    },
-    {
-      "name": "渚戀生",
-      "video_count": 25,
-      "url": "https://ja8play.com/tw/category/actor/%E6%B8%9A%E6%88%80%E7%94%9F"
     },
     {
       "name": "田野憂",
@@ -847,11 +852,6 @@
       "name": "木村玲衣",
       "video_count": 24,
       "url": "https://ja8play.com/tw/category/actor/%E6%9C%A8%E6%9D%91%E7%8E%B2%E8%A1%A3"
-    },
-    {
-      "name": "本庄鈴",
-      "video_count": 24,
-      "url": "https://ja8play.com/tw/category/actor/%E6%9C%AC%E5%BA%84%E9%88%B4"
     },
     {
       "name": "橘内ひなた",
@@ -1169,6 +1169,11 @@
       "url": "https://ja8play.com/tw/category/actor/%E7%9F%B3%E5%B7%9D%E6%BE%AA"
     },
     {
+      "name": "紗倉真菜",
+      "video_count": 22,
+      "url": "https://ja8play.com/tw/category/actor/%E7%B4%97%E5%80%89%E7%9C%9F%E8%8F%9C"
+    },
+    {
       "name": "美木ひなの",
       "video_count": 22,
       "url": "https://ja8play.com/tw/category/actor/%E7%BE%8E%E6%9C%A8%E3%81%B2%E3%81%AA%E3%81%AE"
@@ -1277,11 +1282,6 @@
       "name": "白石茉莉奈",
       "video_count": 21,
       "url": "https://ja8play.com/tw/category/actor/%E7%99%BD%E7%9F%B3%E8%8C%89%E8%8E%89%E5%A5%88"
-    },
-    {
-      "name": "紗倉真菜",
-      "video_count": 21,
-      "url": "https://ja8play.com/tw/category/actor/%E7%B4%97%E5%80%89%E7%9C%9F%E8%8F%9C"
     },
     {
       "name": "菊乃蘭",
@@ -4064,6 +4064,11 @@
       "url": "https://ja8play.com/tw/category/actor/%E7%BE%8E%E7%B9%94%E3%81%82%E3%82%93"
     },
     {
+      "name": "與田鈴",
+      "video_count": 5,
+      "url": "https://ja8play.com/tw/category/actor/%E8%88%87%E7%94%B0%E9%88%B4"
+    },
+    {
       "name": "花撫彩",
       "video_count": 5,
       "url": "https://ja8play.com/tw/category/actor/%E8%8A%B1%E6%92%AB%E5%BD%A9"
@@ -4147,6 +4152,11 @@
       "name": "なつみ柑奈",
       "video_count": 4,
       "url": "https://ja8play.com/tw/category/actor/%E3%81%AA%E3%81%A4%E3%81%BF%E6%9F%91%E5%A5%88"
+    },
+    {
+      "name": "まんげつおちゃずけくも",
+      "video_count": 4,
+      "url": "https://ja8play.com/tw/category/actor/%E3%81%BE%E3%82%93%E3%81%92%E3%81%A4%E3%81%8A%E3%81%A1%E3%82%83%E3%81%9A%E3%81%91%E3%81%8F%E3%82%82"
     },
     {
       "name": "七瀬ほのか",
@@ -4644,11 +4654,6 @@
       "url": "https://ja8play.com/tw/category/actor/%E8%83%A1%E6%A1%83%E3%82%82%E3%81%88"
     },
     {
-      "name": "與田鈴",
-      "video_count": 4,
-      "url": "https://ja8play.com/tw/category/actor/%E8%88%87%E7%94%B0%E9%88%B4"
-    },
-    {
       "name": "花鳥斗架",
       "video_count": 4,
       "url": "https://ja8play.com/tw/category/actor/%E8%8A%B1%E9%B3%A5%E6%96%97%E6%9E%B6"
@@ -4744,11 +4749,6 @@
       "url": "https://ja8play.com/tw/category/actor/%E3%81%99%E3%81%9A%E3%82%81%E3%82%86%E3%82%89"
     },
     {
-      "name": "まんげつおちゃずけくも",
-      "video_count": 3,
-      "url": "https://ja8play.com/tw/category/actor/%E3%81%BE%E3%82%93%E3%81%92%E3%81%A4%E3%81%8A%E3%81%A1%E3%82%83%E3%81%9A%E3%81%91%E3%81%8F%E3%82%82"
-    },
-    {
       "name": "ろりぃ",
       "video_count": 3,
       "url": "https://ja8play.com/tw/category/actor/%E3%82%8D%E3%82%8A%E3%81%83"
@@ -4782,6 +4782,11 @@
       "name": "三輪しずか",
       "video_count": 3,
       "url": "https://ja8play.com/tw/category/actor/%E4%B8%89%E8%BC%AA%E3%81%97%E3%81%9A%E3%81%8B"
+    },
+    {
+      "name": "中条彩那",
+      "video_count": 3,
+      "url": "https://ja8play.com/tw/category/actor/%E4%B8%AD%E6%9D%A1%E5%BD%A9%E9%82%A3"
     },
     {
       "name": "乃咲みくる",
@@ -5732,11 +5737,6 @@
       "name": "上高なりみ",
       "video_count": 2,
       "url": "https://ja8play.com/tw/category/actor/%E4%B8%8A%E9%AB%98%E3%81%AA%E3%82%8A%E3%81%BF"
-    },
-    {
-      "name": "中条彩那",
-      "video_count": 2,
-      "url": "https://ja8play.com/tw/category/actor/%E4%B8%AD%E6%9D%A1%E5%BD%A9%E9%82%A3"
     },
     {
       "name": "中森心心奈",
@@ -7062,6 +7062,11 @@
       "name": "青山ネル",
       "video_count": 2,
       "url": "https://ja8play.com/tw/category/actor/%E9%9D%92%E5%B1%B1%E3%83%8D%E3%83%AB"
+    },
+    {
+      "name": "靖宮茜",
+      "video_count": 2,
+      "url": "https://ja8play.com/tw/category/actor/%E9%9D%96%E5%AE%AE%E8%8C%9C"
     },
     {
       "name": "音羽ゆうあ",
@@ -11507,11 +11512,6 @@
       "name": "青葉香奈",
       "video_count": 1,
       "url": "https://ja8play.com/tw/category/actor/%E9%9D%92%E8%91%89%E9%A6%99%E5%A5%88"
-    },
-    {
-      "name": "靖宮茜",
-      "video_count": 1,
-      "url": "https://ja8play.com/tw/category/actor/%E9%9D%96%E5%AE%AE%E8%8C%9C"
     },
     {
       "name": "音井もも",
